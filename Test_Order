@@ -1,0 +1,2 @@
+测试一下完整的FedChat 10轮 CIFAR10
+python src/main.py --model=resnet10 --dataset=cifar10 --iid=0 --epochs=100 --level_n_system=0.4 --level_n_lowerb=0.5 --target_acc=0.9 --num_users=50 --frac=0.2 --non_iid_prob_class=0.7 --alpha_dirichlet=10.0 --gpu_id=0 --run_file='Test_FedChat' --selection_agent=1 --performance_agent=1 --fairness_agent=1 --energy_agent=1 --fusion_agent=1 --performance_agent_message=1 --fairness_agent_message=1 --energy_agent_message=1
